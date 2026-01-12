@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OnionL1.API/OnionL1.API.csproj" />
+  <Project Path="OnionL1.Application/OnionL1.Application.csproj" />
+  <Project Path="OnionL1.Domain/OnionL1.Domain.csproj" />
+  <Project Path="OnionL1.Infrastructure/OnionL1.Infrastructure.csproj" />
+</Solution>
