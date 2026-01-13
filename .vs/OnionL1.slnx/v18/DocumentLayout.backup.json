@@ -1,7 +1,72 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Backend\\OnionL1\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Backend\\OnionL1\\OnionL1.Infrastructure\\Migrations\\20260113151419_tbssssssssssssssssssssss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OnionL1.Infrastructure\\Migrations\\20260113151419_tbssssssssssssssssssssss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3353E3-9FEF-3F4C-B7C0-60A89087D0C4}|OnionL1.API\\OnionL1.API.csproj|c:\\backend\\onionl1\\onionl1.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3353E3-9FEF-3F4C-B7C0-60A89087D0C4}|OnionL1.API\\OnionL1.API.csproj|solutionrelative:onionl1.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\entities\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\entities\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3353E3-9FEF-3F4C-B7C0-60A89087D0C4}|OnionL1.API\\OnionL1.API.csproj|c:\\backend\\onionl1\\onionl1.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1A3353E3-9FEF-3F4C-B7C0-60A89087D0C4}|OnionL1.API\\OnionL1.API.csproj|solutionrelative:onionl1.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AFA7BC1-C36D-3D17-786F-230C82DF4FB3}|OnionL1.Infrastructure\\OnionL1.Infrastructure.csproj|c:\\backend\\onionl1\\onionl1.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AFA7BC1-C36D-3D17-786F-230C82DF4FB3}|OnionL1.Infrastructure\\OnionL1.Infrastructure.csproj|solutionrelative:onionl1.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\entities\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\entities\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\entities\\propertyimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\entities\\propertyimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\entities\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\entities\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\entities\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\entities\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\enums\\paymenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\enums\\paymenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\enums\\propertystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\enums\\propertystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|c:\\backend\\onionl1\\onionl1.domain\\enums\\propertytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D15E104-E9AD-BAA7-48A9-5CE5BD114417}|OnionL1.Domain\\OnionL1.Domain.csproj|solutionrelative:onionl1.domain\\enums\\propertytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +74,219 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260113151419_tbssssssssssssssssssssss.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Infrastructure\\Migrations\\20260113151419_tbssssssssssssssssssssss.cs",
+              "RelativeDocumentMoniker": "OnionL1.Infrastructure\\Migrations\\20260113151419_tbssssssssssssssssssssss.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Infrastructure\\Migrations\\20260113151419_tbssssssssssssssssssssss.cs",
+              "RelativeToolTip": "OnionL1.Infrastructure\\Migrations\\20260113151419_tbssssssssssssssssssssss.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T15:14:24.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.API\\Program.cs",
+              "RelativeDocumentMoniker": "OnionL1.API\\Program.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.API\\Program.cs",
+              "RelativeToolTip": "OnionL1.API\\Program.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAmwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T14:48:08.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.API\\appsettings.json",
+              "RelativeDocumentMoniker": "OnionL1.API\\appsettings.json",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.API\\appsettings.json",
+              "RelativeToolTip": "OnionL1.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-13T14:46:00.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "OnionL1.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "OnionL1.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T14:36:47.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactMessage.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\ContactMessage.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Entities\\ContactMessage.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\ContactMessage.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Entities\\ContactMessage.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA7wA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T14:28:41.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Entities\\Payment.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\Payment.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Entities\\Payment.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwCQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T14:25:22.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Favorite.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\Favorite.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Entities\\Favorite.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\Favorite.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Entities\\Favorite.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T14:23:57.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PropertyImage.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\PropertyImage.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Entities\\PropertyImage.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\PropertyImage.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Entities\\PropertyImage.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T14:13:11.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PaymentType.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Enums\\PaymentType.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Enums\\PaymentType.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Enums\\PaymentType.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Enums\\PaymentType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:48:03.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Enums\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Enums\\PaymentStatus.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Enums\\PaymentStatus.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Enums\\PaymentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:43:14.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Enums\\UserRole.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Enums\\UserRole.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:42:37.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PropertyStatus.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Enums\\PropertyStatus.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Enums\\PropertyStatus.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Enums\\PropertyStatus.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Enums\\PropertyStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:41:38.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PropertyType.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Enums\\PropertyType.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Enums\\PropertyType.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Enums\\PropertyType.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Enums\\PropertyType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:38:31.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Property.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\Property.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Entities\\Property.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\Property.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Entities\\Property.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:19:58.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:13:52.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "OnionL1.Domain\\Entities\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Backend\\OnionL1\\OnionL1.Domain\\Entities\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "OnionL1.Domain\\Entities\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T13:07:12.832Z",
+              "EditorCaption": ""
             }
           ]
         }
