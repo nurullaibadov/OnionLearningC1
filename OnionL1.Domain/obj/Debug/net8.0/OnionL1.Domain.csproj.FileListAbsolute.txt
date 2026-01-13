@@ -1,0 +1,14 @@
+C:\Backend\OnionL1\OnionL1.Domain\bin\Debug\net8.0\OnionL1.Domain.deps.json
+C:\Backend\OnionL1\OnionL1.Domain\bin\Debug\net8.0\OnionL1.Domain.dll
+C:\Backend\OnionL1\OnionL1.Domain\bin\Debug\net8.0\OnionL1.Domain.pdb
+C:\Backend\OnionL1\OnionL1.Domain\obj\Debug\net8.0\OnionL1.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Backend\OnionL1\OnionL1.Domain\obj\Debug\net8.0\OnionL1.Domain.AssemblyInfoInputs.cache
+C:\Backend\OnionL1\OnionL1.Domain\obj\Debug\net8.0\OnionL1.Domain.AssemblyInfo.cs
+C:\Backend\OnionL1\OnionL1.Domain\obj\Debug\net8.0\OnionL1.Domain.csproj.CoreCompileInputs.cache
+C:\Backend\OnionL1\OnionL1.Domain\obj\Debug\net8.0\OnionL1.Domain.sourcelink.json
+C:\Backend\OnionL1\OnionL1.Domain\obj\Debug\net8.0\OnionL1.Domain.dll
+C:\Backend\OnionL1\OnionL1.Domain\obj\Debug\net8.0\refint\OnionL1.Domain.dll
+C:\Backend\OnionL1\OnionL1.Domain\obj\Debug\net8.0\OnionL1.Domain.pdb
+C:\Backend\OnionL1\OnionL1.Domain\obj\Debug\net8.0\ref\OnionL1.Domain.dll
+C:\Backend\OnionL1\OnionL1.Domain\bin\Debug\net8.0\OnionL1.Domain.runtimeconfig.json
+C:\Backend\OnionL1\OnionL1.Domain\obj\Debug\net8.0\OnionL1.Domain.genruntimeconfig.cache
