@@ -17,4 +17,8 @@
     <ProjectReference Include="..\OnionL1.Domain\OnionL1.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Services\" />
+  </ItemGroup>
+
 </Project>

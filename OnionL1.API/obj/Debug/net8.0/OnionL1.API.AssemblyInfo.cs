@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OnionL1.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8739e243be843d46f46605b8cfb53284c50822c2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9c9e8fa2a5313d00d22d50868a17933b4331945c")]
 [assembly: System.Reflection.AssemblyProductAttribute("OnionL1.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OnionL1.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
